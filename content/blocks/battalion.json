@@ -1,0 +1,57 @@
+{
+  "type": "ItemTurret",
+  "name": "Battalion",
+  "description": "A volley-fire turret that utilizes titanium. It launches a dense fan of numerous small, high-velocity blue projectiles. Supports liquid cooling.",
+  "size": 2,
+  "health": 720,
+  "range": 190,
+  "reload": 78,
+  "recoil": 2.5,
+  "rotateSpeed": 5.5,
+  "inaccuracy": 18,
+  "targetAir": false,
+  "targetGround": true,
+  "shootSound": "shootBig",
+
+  "shoot": {
+    "type": "ShootSpread",
+    "shots": 14,
+    "spread": 1.6
+  },
+
+  "coolant": {
+    "type": "ConsumeCoolant",
+    "amount": 0.2
+  },
+
+  "ammoTypes": {
+    "titanium": {
+      "type": "BasicBulletType",
+      "speed": 6.5,
+      "damage": 35,
+      "width": 5,
+      "height": 8,
+      "lifetime": 30,
+      "ammoMultiplier": 2,
+      "frontColor": "8aa3f4",
+      "backColor": "596ab8",
+      "trailColor": "697ec7",
+      "trailWidth": 1.2,
+      "trailLength": 4,
+      "shootEffect": "shootSmall",
+      "smokeEffect": "shootSmallSmoke",
+      "hitEffect": "hitBulletSmall",
+      "despawnEffect": "hitBulletSmall"
+    }
+  },
+
+  "requirements": [
+    "graphite/35",
+    "titanium/65",
+    "silicon/30",
+    "plastanium/40"
+  ],
+
+  "category": "turret",
+  "research": "ripple"
+}

@@ -1,0 +1,61 @@
+{
+  "type": "Drill",
+  "name": "Electric Drilling Rig",
+  "description": "An electric drilling rig that uses electricity instead of other resources to extract materials. When supplied with maximum energy, it becomes the best drill; with minimum energy, it becomes the worst.",
+  "size": 4,
+  "health": 600,
+  
+  "tier": 5,
+  "drillTime": 600.0,
+  
+  "hasPower": true,
+  "update": true,
+  "solid": true,
+  
+  "consumes": {
+    "power": 6.0
+  },
+  
+  "requirements": [
+    "copper/200",
+    "lead/160",
+    "silicon/110",
+    "titanium/80",
+    "thorium/50",
+    "surge-alloy/50"
+  ],
+  "category": "production",
+  "research": "laser-drill",
+  
+  "drawer": {
+    "type": "DrawMulti",
+    "drawers": [
+      {
+        "type": "DrawDefault"
+      },
+      {
+        "type": "DrawRim"
+      },
+      {
+        "type": "DrawRotator",
+        "speed": 3.0
+      },
+      {
+        "type": "DrawClass",
+        "suffix": "-top"
+      }
+    ]
+  },
+  
+  "drillEffect": {
+    "type": "ParticleEffect",
+    "line": true,
+    "particles": 4,
+    "lifetime": 22.0,
+    "length": 11.0,
+    "strokeFrom": 1.5,
+    "strokeTo": 0.0,
+    "colorFrom": "ffcc44",
+    "colorTo": "ff7722"
+  }
+}

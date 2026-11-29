@@ -1,0 +1,21 @@
+{
+  "name": "Electric Incinerator",
+  "description": "Uses heavy electric current to vaporize internal mass. Functions faster than the Pyratite Incinerator.",
+  "category": "crafting",
+  "health": 320,
+  "requirements": [
+      "copper/65",
+      "lead/50",
+      "scrap/90",
+      "titanium/50"
+  ],
+  "research": {
+    "parent": "waste-incinerator",
+    "requirements": [
+      "copper/100",
+      "lead/80",
+      "scrap/150",
+      "titanium/90"
+    ]
+  }
+}

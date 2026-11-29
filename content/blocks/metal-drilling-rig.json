@@ -1,0 +1,21 @@
+{
+  "type": "Drill",
+  "name": "Metal Drilling Rig",
+  "description": "This drill is an excellent choice for the early game, right after you’ve obtained some Lead. It’s quite sturdy and performs well, though it is heavy and takes a long time to build.",
+  "size": 2,
+  "health": 400,
+  
+  "tier": 2,
+  "drillTime": 600.0,
+  
+  "buildCostMultiplier": 3.5,
+  
+  "requirements": [
+    "copper/10",
+    "lead/15",
+    "scrap/20"
+  ],
+  
+  "category": "production",
+  "research": "mechanical-drill"
+}

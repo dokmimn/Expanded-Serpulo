@@ -1,0 +1,20 @@
+{
+  "type": "LiquidRouter",
+  "name": "Armored Liquid Tank",
+  "description": "Reinforced 3x3 fluid tank. It features double the durability and is immune to catching fire from hot liquids.",
+  "size": 3,
+  "health": 1100,
+  "scaledHealth": 180,
+  "liquidCapacity": 1500,
+  "solid": true,
+  "hasLiquids": true,
+  "outputsLiquid": true,
+  "canBurn": false,
+  "requirements": [
+    "metaglass/40",
+    "titanium/20",
+    "plastanium/40"
+  ],
+  "category": "liquid",
+  "research": "liquid-tank"
+}

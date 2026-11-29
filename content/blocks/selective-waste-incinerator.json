@@ -1,0 +1,19 @@
+{
+  "name": "Selective Waste Incinerator",
+  "description": "Incinerates all incoming resources except the one selected. The chosen resource passes through safely.",
+  "category": "distribution",
+  "health": 160,
+  "requirements": [
+    "copper/5",
+    "lead/5",
+    "coal/3"
+  ],
+  "research": {
+    "parent": "sorter",
+    "requirements": [
+      "copper/50",
+      "lead/50",
+      "coal/30"
+    ]
+  }
+}

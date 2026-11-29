@@ -1,0 +1,11 @@
+{
+  "name": "Explosive wall",
+  "description": "An explosive wall that deals damage within a small radius if it is being destroyed. It detonates completely upon total destruction.",
+  "category": "defense",
+  "buildCostMultiplier": 1.4,
+  "requirements": [
+    "blast-compound/4",
+    "pyratite/2"
+  ],
+  "research": "titanium-wall"
+}

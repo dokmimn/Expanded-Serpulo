@@ -1,0 +1,18 @@
+{
+  "name": "expanded-serpulo",
+  "displayName": "Expanded Serpulo",
+  "author": "[#e6bd07]dokmimn",
+  "description": "This mod adds a multitude of blocks and mechanics to [#6007e6]Serpulo.
+  Here are all the new blocks:
+  The mod adds:
+  Waste incinerators
+  Triple Distributor
+  Explosive walls
+  Conveyors
+  Drills...
+  And all of this is in the Serpulo tech tree!",
+  "subtitle": "[#17d44a]BETA - RELEASE!",
+  "version": "[#17d44a]beta-release-1",
+  "minGameVersion": "160",
+  "main": "acidfactory.ExpandedSerpuloMod"
+}

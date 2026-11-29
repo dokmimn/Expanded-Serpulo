@@ -1,0 +1,11 @@
+{
+  "name": "Large explosive wall",
+  "description": "A large explosive wall that deals damage within a small radius if it is being destroyed. It explodes completely when destroyed.",
+  "category": "defense",
+  "buildCostMultiplier": 1.4,
+  "requirements": [
+    "blast-compound/16",
+    "pyratite/8"
+  ],
+  "research": "explosive-wall"
+}

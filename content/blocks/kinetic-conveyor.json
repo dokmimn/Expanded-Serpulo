@@ -1,0 +1,17 @@
+{
+  "type": "StackConveyor",
+  "name": "Kinetic Conveyor",
+  "description": "Advanced kinetic-alloy batch conveyor. Transports up to 20 items in a single capsule at high speed.",
+  "health": 140,
+  "speed": 0.08,
+  "itemCapacity": 20,
+  "outputRouter": true,
+  "hasPower": false,
+  "requirements": [
+    "graphite/2",
+    "silicon/2",
+    "surge-alloy/1"
+  ],
+  "category": "distribution",
+  "research": "armored-conveyor"
+}

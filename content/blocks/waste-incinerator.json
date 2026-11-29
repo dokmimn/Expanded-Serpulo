@@ -1,0 +1,20 @@
+{
+  "name": "Waste Incinerator",
+  "description": "This block allows for the irreversible destruction of any resources placed on its stand, requiring no fuel whatsoever.",
+  "category": "distribution",
+  "health": 160,
+  "hasLiquids": false,
+  "requirements": [
+    "copper/5",
+    "lead/5",
+    "coal/3"
+  ],
+  "research": {
+    "parent": "selective-waste-incinerator",
+    "requirements": [
+      "copper/50",
+      "lead/50",
+      "coal/30"
+    ]
+  }
+}

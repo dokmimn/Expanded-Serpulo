@@ -1,0 +1,59 @@
+{
+  "type": "LiquidTurret",
+  "name": "Freezer",
+  "description": "3x3 cryogenic turret. Fires volleys of three large cryogenic projectiles that slow down and freeze enemies. Requires energy and a constant supply of cryogenic fluid.",
+  "size": 3,
+  "health": 1450,
+  "range": 230,
+  "reload": 45,
+  "recoil": 3.0,
+  "rotateSpeed": 4.5,
+  "inaccuracy": 6,
+  "liquidCapacity": 40,
+  "targetAir": true,
+  "targetGround": true,
+  "shootSound": "shootBig",
+
+  "shoot": {
+    "type": "ShootSpread",
+    "shots": 3,
+    "spread": 4.0
+  },
+
+  "consumes": {
+    "power": 5.0
+  },
+
+  "ammoTypes": {
+    "cryofluid": {
+      "type": "BasicBulletType",
+      "speed": 7.5,
+      "damage": 30,
+      "width": 15,
+      "height": 21,
+      "lifetime": 32,
+      "ammoUseEffect": "none",
+      "status": "freezing",
+      "statusDuration": 240,
+      "frontColor": "87ceeb",
+      "backColor": "00bfff",
+      "trailColor": "6ec5ff",
+      "trailWidth": 3.2,
+      "trailLength": 9,
+      "shootEffect": "shootBig",
+      "smokeEffect": "shootBigSmoke",
+      "hitEffect": "freezing",
+      "despawnEffect": "freezing"
+
+    }
+  },
+
+  "requirements": [
+    "copper/200",
+    "titanium/150",
+    "plastanium/100"
+  ],
+
+  "category": "turret",
+  "research": "tsunami"
+}

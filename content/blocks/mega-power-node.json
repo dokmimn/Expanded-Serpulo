@@ -1,0 +1,18 @@
+{
+  "type": "PowerNode",
+  "name": "Mega Power Node",
+  "description": "A large, 2x2 main power hub. It transmits energy over vast distances but supports no more than 5 simultaneous connections.",
+  "size": 2,
+  "health": 450,
+  "scaledHealth": 50,
+  "maxNodes": 5,
+  "laserRange": 32,
+  "requirements": [
+    "lead/30",
+    "titanium/30",
+    "silicon/15",
+    "plastanium/20"
+  ],
+  "category": "power",
+  "research": "power-node-large"
+}

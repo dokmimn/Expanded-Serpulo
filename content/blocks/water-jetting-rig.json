@@ -1,0 +1,45 @@
+{
+  "type": "Drill",
+  "name": "Water Jetting Rig",
+  "description": "This drill uses water as fuel to extract resources; it is far superior to the starter drills and is a great choice when the resources required for more powerful drills are unavailable.",
+  "size": 3,
+  "health": 360,
+  
+  "tier": 3,
+  "drillTime": 1150.0,
+  "hardiness": 0.5,
+  
+  "hasLiquids": true,
+  "update": true,
+  "solid": true,
+  
+  "consumes": {
+    "liquid": {
+      "liquid": "water",
+      "amount": 0.15,
+      "booster": false
+    }
+  },
+  
+  "requirements": [
+    "copper/75",
+    "lead/65",
+    "silicon/30",
+    "metaglass/20"
+  ],
+  
+  "category": "production",
+  "research": "pneumatic-drill",
+  
+  "drillEffect": {
+    "type": "ParticleEffect",
+    "line": true,
+    "particles": 5,
+    "lifetime": 20.0,
+    "length": 8.0,
+    "strokeFrom": 1.2,
+    "strokeTo": 0.0,
+    "colorFrom": "596ab8",
+    "colorTo": "8aa3f4"
+  }
+}

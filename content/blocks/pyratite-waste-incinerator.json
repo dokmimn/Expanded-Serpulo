@@ -1,0 +1,25 @@
+{
+  "type": "acidfactory.PyratiteIncinerator",
+  "name": "Pyratite Waste Incinerator",
+  "description": "Burns waste using pyratite as fuel. Functions slightly faster than a standard incinerator.",
+  "category": "crafting",
+  "size": 3,
+  "health": 280,
+  "hasItems": true,
+  "craftTime": 300.0,
+  "requirements": [
+      "copper/65",
+      "lead/50",
+      "pyratite/30",
+      "scrap/90"
+  ],
+  "research": {
+    "parent": "waste-incinerator",
+    "requirements": [
+      "copper/100",
+      "lead/80",
+      "pyratite/60",
+      "scrap/150"
+    ]
+  }
+}

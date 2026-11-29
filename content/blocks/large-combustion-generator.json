@@ -1,0 +1,43 @@
+{
+  "type": "ConsumeGenerator",
+  "name": "Large Combustion Generator",
+  "description": "A large internal-combustion generator. It burns solid combustible fuel and produces electricity.",
+  "size": 3,
+  "health": 500,
+  "scaledHealth": 55.6,
+  "buildCostMultiplier": 0.4,
+  "hasItems": true,
+  "itemCapacity": 21,
+  "itemDuration": 180.0,
+  "powerProduction": 2.5,
+  "generateEffect": "generatespark",
+  "effectChance": 0.05,
+  "ambientSound": "smelter",
+  "ambientSoundVolume": 0.06,
+
+  "consumes": {
+    "itemFlammable": {}
+  },
+
+  "requirements": [
+    "copper/150",
+    "lead/170",
+    "titanium/100",
+    "silicon/120"
+  ],
+
+  "category": "power",
+  "research": "power-node",
+
+  "drawer": {
+    "type": "DrawMulti",
+    "drawers": [
+      {
+        "type": "DrawDefault"
+      },
+      {
+        "type": "DrawWarmupRegion"
+      }
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Arsonist",
+  "description": "Heavy 3x3 flamethrower turret. Combines oil and molten slag to unleash a massive stream of scorching fire. Consumes high power and requires both liquids.",
+  "category": "turret",
+  "shootSound": "flame",
+  "requirements": [
+    "copper/700",
+    "lead/400",
+    "graphite/400",
+    "silicon/400",
+    "metaglass/200",
+    "plastanium/300"
+  ],
+  "research": "meltdown"
+}

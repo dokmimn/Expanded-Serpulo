@@ -1,0 +1,23 @@
+{
+  "name": "Slagging Incinerator",
+  "description": "Melts down anything using molten slag. The fastest and most powerful incinerator.",
+  "category": "crafting",
+  "health": 400,
+  "requirements": [
+      "copper/65",
+      "lead/50",
+      "scrap/90",
+      "blast-compound/40",
+      "metaglass/70"
+  ],
+  "research": {
+    "parent": "waste-incinerator",
+    "requirements": [
+      "copper/100",
+      "lead/80",
+      "scrap/150",
+      "blast-compound/80",
+      "metaglass/110"
+    ]
+  }
+}
